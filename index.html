@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Julianne Virtus Resume</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      background: #e6e6e6; /* white outside background */
+      color: #222; 
+    }
+
+    .resume {
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      max-width: 300px;
+      margin: 30px auto;
+      background: #fff; /* resume itself is white */
+      min-height: 100vh;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    /* Sidebar */
+    .sidebar {
+      background: #fff; /* pure white inside */
+      padding: 25px;
+      border-right: 1px solid #ddd;
+    }
+
+    .sidebar h3 {
+      background: #111;
+      color: #ffff;
+      padding: 8px 12px;
+      margin: 20px 0 10px;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .sidebar p,
+    .sidebar li {
+      font-size: 0.9rem;
+      margin: 6px 0;
+      line-height: 1.4;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .sidebar ul li::before {
+      content: "• ";
+      color: #111;
+      font-weight: bold;
+    }
+
+    /* Main Content */
+    .main {
+      padding: 40px 30px;
+    }
+
+    .main h1 {
+      font-size: 2.3rem;
+      font-weight: 800;
+      margin: 0;
+    }
+    .main h2 {
+      font-size: 1rem;
+      margin: 8px 0 25px;
+      font-weight: 400;
+      color: #4e4e4e;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .section-title {
+      font-size: 1.1rem;
+      font-weight: bold;
+      margin: 30px 0 15px;
+      text-transform: uppercase;
+      border-bottom: 2px solid #000;
+      display: inline-block;
+      padding-bottom: 3px;
+    }
+
+    .job {
+      margin-bottom: 28px;
+    }
+    .job h3 {
+      font-size: 1rem;
+      font-weight: 800;
+      margin: 0 0 5px;
+    }
+    .job small {
+      color: #666;
+      display: block;
+      font-size: 0.85rem;
+      margin-bottom: 8px;
+    }
+    .job p {
+      font-size: 0.9rem;
+      margin: 5px 0;
+      line-height: 1.5;
+    }
+
+    /* References */
+    .references {
+      display: flex;
+      gap: 40px;
+      font-size: 0.9rem;
+      margin-top: 25px;
+    }
+    .references div {
+      flex: 1;
+    }
+  </style>
+</head>
+<body>
+  <div class="resume">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h3>Contact</h3>
+      <p><strong>Phone</strong><br>+63 440 555 09</p>
+      <p><strong>Email</strong><br>chefvirtus@gmail.com</p>
+      <p><strong>Address</strong><br>29 Rue de Cotte, 75012 Paris</p>
+
+      <h3>Education</h3>
+      <ul>
+        <li>Le Cordon Bleu Paris – Grand Diplôme de Cuisine &amp; Pâtisserie<br><small>2029 – 2031</small></li>
+        <li>University of the Philippines – BS Food Technology<br><small>2024 – 2028</small></li>
+      </ul>
+
+      <h3>Skills</h3>
+      <ul>
+        <li>🔥 Filipino Haute Cuisine</li>
+        <li>🧪 Flavor Engineering</li>
+        <li>🥖 Artisanal Baking</li>
+        <li>🍽 Plating Design &amp; Molecular Gastronomy</li>
+        <li>📊 Restaurant Concept Development</li>
+        <li>📚 Culinary Education</li>
+      </ul>
+
+      <h3>Language</h3>
+      <ul>
+        <li>English 🇬🇧 – Native</li>
+        <li>Filipino 🇵🇭 – Fluent</li>
+        <li>French 🇫🇷 – Conversational</li>
+      </ul>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+      <h1>VIRTUS, JULIANNE.</h1>
+      <h2>Michelin-Starred Culinary Artist | Author | Culinary Entrepreneur</h2>
+
+      <div class="section-title">Professional Experience</div>
+
+      <div class="job">
+        <h3>Culinary Artist</h3>
+        <small>2025 – 2040 | Paris, France</small>
+        <p>Visionary chef with a passion for elevating Filipino cuisine to the global stage. With over 15 years of experience across prestigious kitchens, TV shows, and global culinary tours, I’ve built a reputation for bold flavors, artistic plating, and soulful storytelling through food.</p>
+      </div>
+
+      <div class="job">
+        <h3>Virtus Groups, Anywhere (New York)</h3>
+        <small>2025 – 2040</small>
+        <p>Launched 3 Michelin-starred restaurants including Kusina sa Kalye, Maharlika Modern, and Sarsa de Makabayan. Introduced a 20-course Filipino degustation menu featured in The World’s 50 Best Restaurants. Pioneered the world’s first AI-powered recipe app for home chefs.</p>
+      </div>
+
+      <div class="job">
+        <h3>Culinary Director &amp; TV Host</h3>
+        <small>2025 – 2040</small>
+        <p>🎬 Hosted “Timpla: A Chef’s Journey” on Netflix (2033–2036), exploring rare indigenous ingredients across Southeast Asia. Won a James Beard Award for Best Culinary Series. Worked at Noma, Copenhagen (2031–2033) under Chef René Redzepi, specializing in fermentation and foraging.</p>
+      </div>
+
+      <div class="section-title">References</div>
+      <div class="references">
+        <div>
+          <strong>Virtus, Julianne</strong><br>
+          Vrts Inc. / CEO<br>
+          Phone: +63 440 555 09<br>
+          Email: julianne@virtuskitchen.com
+        </div>
+        <div>
+          <strong>Virtus Kitchen</strong><br>
+          Vrts Inc. / CEO<br>
+          Phone: +63 440 555 09<br>
+          Email: julianne@virtuskitchen.com
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
